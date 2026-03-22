@@ -21,20 +21,6 @@ CSS3
 Bootstrap 5
 Bootstrap Icons
 
-
-📁 Proje Yapısı
-
-
-emaartech-building/
-│
-├── index.html
-├── style.css
-├── images/
-│   ├── home1.jpg
-│   ├── home2.jpg
-│   ├── logo1.png
-│   └── ...
-
 🎯 Amaç
 
 Bu proje:
