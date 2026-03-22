@@ -3,6 +3,7 @@
 Modern ve responsive bir emlak web sitesi projesidir. Bu proje, kullanıcıların konutları inceleyebileceği, hizmetleri görebileceği ve firma hakkında bilgi alabileceği bir arayüz sunar.
 
 🚀 Özellikler
+
 ✅ Responsive tasarım (mobil uyumlu)
 ✅ Bootstrap 5 kullanımı
 ✅ Carousel (slider) alanı
@@ -12,16 +13,18 @@ Modern ve responsive bir emlak web sitesi projesidir. Bu proje, kullanıcıları
 ✅ Müşteri yorumları (reviews)
 ✅ Sıkça sorulan sorular (accordion)
 ✅ Footer (iletişim ve sosyal medya)
+
 🛠️ Kullanılan Teknolojiler
+
 HTML5
 CSS3
 Bootstrap 5
 Bootstrap Icons
-📸 Proje Görselleri
 
-(İstersen buraya ekran görüntüsü ekleyebilirsin)
 
 📁 Proje Yapısı
+
+
 emaartech-building/
 │
 ├── index.html
@@ -41,6 +44,8 @@ Bootstrap kullanımını öğrenmek
 Modern UI tasarım mantığını kavramak
 
 amacıyla geliştirilmiştir.
+
+📸 Proje Görselleri
 
 <img width="3002" height="1494" alt="image" src="https://github.com/user-attachments/assets/45b0c1c4-2e5b-414c-a2fe-38b986aee6c5" />
 
